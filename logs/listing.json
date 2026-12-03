@@ -9,8 +9,8 @@
     "status": "success",
     "invalidated": false,
     "model": "nvidia/nemotron-3.5-super-vl",
-    "started_at": "2026-12-03T19:46:37.481769+00:00",
-    "completed_at": "2026-12-03T19:46:37.481769+00:00",
+    "started_at": "2026-12-03T20:03:18.547141+00:00",
+    "completed_at": "2026-12-03T20:03:18.547141+00:00",
     "primary_metric": {
       "name": "mean_SCORE",
       "value": 1.27,
