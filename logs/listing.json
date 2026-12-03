@@ -1,4 +1,22 @@
 {
+  "graded_sentences/base100_v6_windowed.eval": {
+    "eval_id": "base100_v6_windowed",
+    "run_id": "base100_v6_windowed",
+    "task": "base100_v6_windowed",
+    "task_id": "base100_v6_windowed",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "nvidia/nemotron-3.5-super-vl",
+    "started_at": "2026-12-03T21:59:47.980003+00:00",
+    "completed_at": "2026-12-03T21:59:47.980003+00:00",
+    "primary_metric": {
+      "name": "mean_after_SCORE",
+      "value": 6.33,
+      "params": {}
+    }
+  },
   "graded_sentences/base100_v5_windowed.eval": {
     "eval_id": "base100_v5_windowed",
     "run_id": "base100_v5_windowed",
