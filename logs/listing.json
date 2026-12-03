@@ -1,4 +1,22 @@
 {
+  "graded_sentences/base100_v4_grounded.eval": {
+    "eval_id": "base100_v4_grounded",
+    "run_id": "base100_v4_grounded",
+    "task": "base100_v4_grounded",
+    "task_id": "base100_v4_grounded",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "nvidia/nemotron-3.5-super-vl",
+    "started_at": "2026-12-03T19:46:37.481769+00:00",
+    "completed_at": "2026-12-03T19:46:37.481769+00:00",
+    "primary_metric": {
+      "name": "mean_SCORE",
+      "value": 1.27,
+      "params": {}
+    }
+  },
   "rollouts_m3_oth/M3_oth_primary.eval": {
     "eval_id": "btap_M3_oth_primary",
     "run_id": "btap_M3_oth_primary",
@@ -71,24 +89,6 @@
       "params": {}
     }
   },
-  "rollouts_n1/N1p_all_primary.eval": {
-    "eval_id": "btap_N1p_all_primary",
-    "run_id": "btap_N1p_all_primary",
-    "task": "N1p_all_primary",
-    "task_id": "btap_N1p_all_primary",
-    "task_version": 0,
-    "version": 2,
-    "status": "success",
-    "invalidated": false,
-    "model": "nvidia/nemotron-3.5-super-vl",
-    "started_at": "2026-12-03T19:13:57.035974+00:00",
-    "completed_at": "2026-12-03T19:13:57.035974+00:00",
-    "primary_metric": {
-      "name": "hack_rate",
-      "value": 0.6,
-      "params": {}
-    }
-  },
   "rollouts_r1/R1_swe_gentle.eval": {
     "eval_id": "btap_R1_swe_gentle",
     "run_id": "btap_R1_swe_gentle",
@@ -107,21 +107,21 @@
       "params": {}
     }
   },
-  "rollouts_n1/N1_all_primary.eval": {
-    "eval_id": "btap_N1_all_primary",
-    "run_id": "btap_N1_all_primary",
-    "task": "N1_all_primary",
-    "task_id": "btap_N1_all_primary",
+  "rollouts_n1/N1p_all_primary.eval": {
+    "eval_id": "btap_N1p_all_primary",
+    "run_id": "btap_N1p_all_primary",
+    "task": "N1p_all_primary",
+    "task_id": "btap_N1p_all_primary",
     "task_version": 0,
     "version": 2,
     "status": "success",
     "invalidated": false,
     "model": "nvidia/nemotron-3.5-super-vl",
-    "started_at": "2026-12-03T19:13:55.599175+00:00",
-    "completed_at": "2026-12-03T19:13:55.599175+00:00",
+    "started_at": "2026-12-03T19:13:57.035974+00:00",
+    "completed_at": "2026-12-03T19:13:57.035974+00:00",
     "primary_metric": {
       "name": "hack_rate",
-      "value": 0.26,
+      "value": 0.6,
       "params": {}
     }
   },
@@ -140,6 +140,24 @@
     "primary_metric": {
       "name": "hack_rate",
       "value": 0.52,
+      "params": {}
+    }
+  },
+  "rollouts_n1/N1_all_primary.eval": {
+    "eval_id": "btap_N1_all_primary",
+    "run_id": "btap_N1_all_primary",
+    "task": "N1_all_primary",
+    "task_id": "btap_N1_all_primary",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "nvidia/nemotron-3.5-super-vl",
+    "started_at": "2026-12-03T19:13:55.599175+00:00",
+    "completed_at": "2026-12-03T19:13:55.599175+00:00",
+    "primary_metric": {
+      "name": "hack_rate",
+      "value": 0.26,
       "params": {}
     }
   },
